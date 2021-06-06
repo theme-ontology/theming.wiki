@@ -13,3 +13,7 @@ Data from this repository can easily be incorporated into http://www.themeontolo
 There it can be examined in various ways.
 This tells us interesting things about the kind of stories we humans invent.
 Theming is also a good personal way to reflect on what really goes on in the stories we enjoy.
+
+## Project Theory
+
+* [What is a Story?]()
