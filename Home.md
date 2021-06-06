@@ -30,3 +30,9 @@ Theming is also a good personal way to reflect on what really goes on in the sto
 * [The Principles of Collaborative Theming](https://github.com/theme-ontology/theming/wiki/The-Principles-of-Collaborative-Theming)
 
 ## Project Practicalities
+
+* [Files](https://github.com/theme-ontology/theming/wiki/Files)
+* [Directory Structure]()
+* [Story Data](https://github.com/theme-ontology/theming/wiki/Story-Data)
+* [Collection Data](https://github.com/theme-ontology/theming/wiki/Collection-Data)
+* [Theme Data](https://github.com/theme-ontology/theming/wiki/Theme-Data)
