@@ -20,3 +20,13 @@ Theming is also a good personal way to reflect on what really goes on in the sto
 * [What is a Literary Theme?](https://github.com/theme-ontology/theming/wiki/What-is-a-Literary-Theme%3F)
 * [What is the Literary Theme Ontology](https://github.com/theme-ontology/theming/wiki/What-is-Literary-Theme-Ontology%3F)
 * [Central versus Peripheral Themes](https://github.com/theme-ontology/theming/wiki/Central-versus-Peripheral-Themes)
+
+## Story Thematic Annotation in Theory
+
+* [Theming Andrew Lang's Little Red Riding-Hood](https://github.com/theme-ontology/theming/wiki/Theming-Andrew-Lang's-Little-Red-Riding-Hood)
+* [How do I Find Themes once I've Identified a Topic?](https://github.com/theme-ontology/theming/wiki/How-do-I-Find-Themes-once-I've-Identified-a-Topic%3F)
+* [What if no Theme Fits my Identified Topic?](https://github.com/theme-ontology/theming/wiki/What-if-no-Theme-Fits-my-Identified-Topic%3F)
+* [What if I have a Quibble about an Existing Theme?](https://github.com/theme-ontology/theming/wiki/What-if-I-have-a-Quibble-about-a-Theme%3F)
+* [The Principles of Collaborative Theming](https://github.com/theme-ontology/theming/wiki/The-Principles-of-Collaborative-Theming)
+
+
