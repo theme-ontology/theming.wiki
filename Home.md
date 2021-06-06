@@ -16,4 +16,4 @@ Theming is also a good personal way to reflect on what really goes on in the sto
 
 ## Project Theory
 
-* [What is a Story?]()
+* [What is a Story?](https://github.com/theme-ontology/theming/wiki/What-is-a-Story%3F)
