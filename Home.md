@@ -29,4 +29,4 @@ Theming is also a good personal way to reflect on what really goes on in the sto
 * [What if I have a Quibble about an Existing Theme?](https://github.com/theme-ontology/theming/wiki/What-if-I-have-a-Quibble-about-a-Theme%3F)
 * [The Principles of Collaborative Theming](https://github.com/theme-ontology/theming/wiki/The-Principles-of-Collaborative-Theming)
 
-
+## Project Practicalities
