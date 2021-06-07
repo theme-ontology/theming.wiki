@@ -1,4 +1,4 @@
-[[[https://github.com/theme-ontology/tstp/blob/master/projects/favicon2021/avatar-384x384.png?raw=true|alt="Theme Ontology Logo"|height=210px|width=210px]]](https://themeontology.org/)
+[[[https://raw.githubusercontent.com/theme-ontology/tstp/master/projects/favicon2021/avatar-384x384.png|alt="Theme Ontology Logo"|height=210px|width=210px]]](https://themeontology.org/)
 
 Theme Ontology
 ==============
