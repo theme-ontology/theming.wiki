@@ -13,3 +13,10 @@ Theme Ontology
 - [Browse Stories](https://themeontology.org/stories)
 - [Stories in Database Chart](https://themeontology.org/pub/tstpviz/all_stories_by_year.svg)
 - [LTO JSON Files](https://themeontology.org/pub/data/)
+
+### Publications
+- [LTO Theory](http://ceur-ws.org/Vol-2518/paper-WODHSA8.pdf)
+- [Enriched Themes in Star Trek](https://www.digitalstudies.org/articles/10.16995/dscn.316/)
+- [Story Recommender System](https://www.mdpi.com/1999-5903/11/9/182)
+
+
