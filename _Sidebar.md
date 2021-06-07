@@ -4,6 +4,6 @@ Theme Ontology
 ==============
 
 ### Help
-[[Home]]
-[Issues](https://github.com/theme-ontology/theming/issues/new/choose)
-[Discussions](https://github.com/theme-ontology/theming/discussions)
+- [[Home]]
+- [Issues](https://github.com/theme-ontology/theming/issues/new/choose)
+- [Discussions](https://github.com/theme-ontology/theming/discussions)
