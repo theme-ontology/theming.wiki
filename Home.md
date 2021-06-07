@@ -2,7 +2,7 @@
 
 The Theme Ontology Project is an open access, community-based fiction studies undertaking to
 
-1. define common literary themes (or themes for short),
+1. define common literary themes (or "themes" for short),
 2. classify defined themes into a hierarchically structured controlled-vocabulary, and
 3. annotate works of fiction with the themes within a collaborative framework.
 
