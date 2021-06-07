@@ -7,3 +7,9 @@ Theme Ontology
 - [[Home]]
 - [Issues](https://github.com/theme-ontology/theming/issues/new/choose)
 - [Discussions](https://github.com/theme-ontology/theming/discussions)
+
+### Resources
+- [Browse Themes](https://themeontology.org/themes)
+- [Browse Stories](https://themeontology.org/stories)
+- [Stories in Database Chart](https://themeontology.org/pub/tstpviz/all_stories_by_year.svg)
+- [LTO JSON Files](https://themeontology.org/pub/data/)
