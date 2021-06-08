@@ -31,7 +31,7 @@ Theming is also a good personal way to reflect on what really goes on in the sto
 
 ## Project Practicalities
 
-* [File Types](https://github.com/theme-ontology/theming/wiki/Files-Types)
+* [File Types](https://github.com/theme-ontology/theming/wiki/File-Types)
 * [Directory Structure]()
 * [GitHub Branching Model](https://nvie.com/posts/a-successful-git-branching-model/)
 * [Story Data](https://github.com/theme-ontology/theming/wiki/Story-Data)
