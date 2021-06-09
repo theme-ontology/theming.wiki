@@ -19,7 +19,7 @@ Theming is also a good personal way to reflect on what really goes on in the sto
 * [What is a Story?](https://github.com/theme-ontology/theming/wiki/What-is-a-Story%3F)
 * [What is a Literary Theme?](https://github.com/theme-ontology/theming/wiki/What-is-a-Literary-Theme%3F)
 * [What is the Literary Theme Ontology?](https://github.com/theme-ontology/theming/wiki/What-is-Literary-Theme-Ontology%3F)
-* [Central versus Peripheral Themes](https://github.com/theme-ontology/theming/wiki/Central-versus-Peripheral-Themes)
+* [What Distinguished a Central Theme from a Peripheral Theme?](https://github.com/theme-ontology/theming/wiki/What-Distinguished-a-Central-Theme-from-a-Peripheral-Theme%3F)
 
 ## Story Thematic Annotation in Theory
 
