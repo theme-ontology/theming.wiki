@@ -27,7 +27,7 @@ Theming is also a good personal way to reflect on what really goes on in the sto
 * [How do I Find Themes once I've Identified a Topic?](https://github.com/theme-ontology/theming/wiki/How-do-I-Find-Themes-once-I've-Identified-a-Topic%3F)
 * [What if no Theme Fits my Identified Topic?](https://github.com/theme-ontology/theming/wiki/What-if-no-Theme-Fits-my-Identified-Topic%3F)
 * [What if I have a Quibble about an Existing Theme?](https://github.com/theme-ontology/theming/wiki/What-if-I-have-a-Quibble-about-a-Theme%3F)
-* [The Principles of Collaborative Theming](https://github.com/theme-ontology/theming/wiki/The-Principles-of-Collaborative-Theming)
+* [Collaborative Theming Guidelines](https://github.com/theme-ontology/theming/wiki/Collaborative-Theming-Guidelines)
 
 ## Project Practicalities
 
