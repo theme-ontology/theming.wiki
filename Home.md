@@ -42,6 +42,8 @@ Theming is also a good personal way to reflect on what really goes on in the sto
 
 There is no shortage of ways for you to contribute to the project. The first step is to fork the repository as described in this GitHub [help page](https://docs.github.com/en/github/getting-started-with-github/quickstart/fork-a-repo).
 
+The main way to contribute is by familiarizing yourself with the nuts and blots of how to thematically annotate stories, as described in this wiki, and then have fun theming what ever stories you please. Thematically annotated stories can be merged to the original project repository using [pull requests](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests).
+
 
 
 
