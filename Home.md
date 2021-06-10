@@ -40,16 +40,8 @@ Theming is also a good personal way to reflect on what really goes on in the sto
 
 ## Contributing
 
-There is no shortage of ways for you to contribute to the project. To get started either
-* [fork](https://docs.github.com/en/github/getting-started-with-github/quickstart/fork-a-repo) the repo, or
-* email 
-
-No matter how you would like to help, the first step is to either [fork](https://docs.github.com/en/github/getting-started-with-github/quickstart/fork-a-repo) or [clone](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository-from-github/cloning-a-repository) the repository. To clone the repository to your local computer run
-
-`git clone https://github.com/theme-ontology/theming.git` 
-
- While 
+There is no shortage of ways for you to contribute to the project. The first step is to [fork](https://docs.github.com/en/github/getting-started-with-github/quickstart/fork-a-repo) the repository.
 
 
-* [How to Join the Theme Ontology Community]()
-* [Submitting a Thematically Annotated Story]()
+
+
