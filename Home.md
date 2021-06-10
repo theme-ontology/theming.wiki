@@ -40,7 +40,7 @@ Theming is also a good personal way to reflect on what really goes on in the sto
 
 ## Contributing
 
-There is no shortage of ways for you to contribute to the project. The first step is to [fork](https://docs.github.com/en/github/getting-started-with-github/quickstart/fork-a-repo) the repository.
+There is no shortage of ways for you to contribute to the project. The first step is to fork the repository as described in this GitHub [help page](https://docs.github.com/en/github/getting-started-with-github/quickstart/fork-a-repo).
 
 
 
