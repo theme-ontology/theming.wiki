@@ -38,7 +38,7 @@ Theming is also a good personal way to reflect on what really goes on in the sto
 * [Collection Data](https://github.com/theme-ontology/theming/wiki/Collection-Data)
 * [Theme Data](https://github.com/theme-ontology/theming/wiki/Theme-Data)
 
-## Onboarding
+## Contributing
 
 * [How to Join the Theme Ontology Community]()
 * [Submitting a Thematically Annotated Story]()
