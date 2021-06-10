@@ -40,10 +40,15 @@ Theming is also a good personal way to reflect on what really goes on in the sto
 
 ## Contributing
 
-There is no shortage of ways for you to contribute to the project. The first step is to fork the repository as described in this GitHub [help page](https://docs.github.com/en/github/getting-started-with-github/quickstart/fork-a-repo).
+There is no shortage of ways for you to contribute to the project.
 
-The main way to contribute is by familiarizing yourself with the nuts and blots of how to thematically annotate stories, as described in this wiki, and then have fun theming what ever stories you please. Thematically annotated stories can be merged to the original project repository using [pull requests](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests).
+The thing you'll want to do is to fork the repository as described in this GitHub [help page](https://docs.github.com/en/github/getting-started-with-github/quickstart/fork-a-repo).
 
+The main way to contribute is by familiarizing yourself with the nuts and blots of how to thematically annotate stories, as described in this wiki, and then have fun theming what ever stories you please. It's always a good idea to thematically annotate stories in collaboration with others, if you can. Thematically annotated stories can be merged to the original project repository using [pull requests](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests).
 
+Other ways you can contribute to the project include,
+* Improving on the stories that already exist in the database by 1) polishing up theme comments, 2) adding new themes, 3) raising issues to flag misapplied themes, and so on.
+* Improving on theme descriptions in particular, and theme entry contents in general.
+* Improve on existing story descriptions.
 
-
+For those interested contributing on higher level work, including LTO hierarchical organization, email [Paul Sheridan](https://github.com/paul-sheridan) with your GitHub user name to become a project contributor.
