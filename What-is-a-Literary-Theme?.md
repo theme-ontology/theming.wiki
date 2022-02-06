@@ -16,3 +16,5 @@ While there are no strict rules for what makes a good theme, we do have a few ru
 - Don't introduce themes that are specific to a particular fictional universe; generalize them instead.
 - Look for themes that are obvious and seem uncontroversial.
 - Look for themes that expose our human nature through the stories we tell.
+
+Such themes as [**the desire for vengeance**](https://themeontology.org/theme.php?name=the%20desire%20for%20vengeance), [**the horrors of war**](https://themeontology.org/theme.php?name=the%20horrors%20of%20war), [**faith vs. reason**](https://themeontology.org/theme.php?name=faith%20vs.%20reason), and [**what if I underwent a physical metamorphosis**](https://themeontology.org/theme.php?name=what%20if%20I%20underwent%20a%20physical%20metamorphosis) are examples of good themes that pop up in many different stories.
