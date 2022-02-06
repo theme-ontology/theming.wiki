@@ -3,8 +3,6 @@ A theme is said to be *central* to a story when it is either topical more-or-les
 For example a moral of the story may be revealed only towards the end, yet is considered central because it is what most of the story was leading up to.
 A theme is said to be *peripheral* to a story when it is featured only briefly.
 
-Such themes as [**the desire for vengeance**](https://themeontology.org/theme.php?name=the%20desire%20for%20vengeance), [**the horrors of war**](https://themeontology.org/theme.php?name=the%20horrors%20of%20war), [**faith vs. reason**](https://themeontology.org/theme.php?name=faith%20vs.%20reason), and [**what if I underwent a physical metamorphosis**](https://themeontology.org/theme.php?name=what%20if%20I%20underwent%20a%20physical%20metamorphosis) are examples of good themes that pop up in many different stories.
-
 In the project notes files, peripheral themes are called *minor*. 
 Central themes are called either *major* or *choice*.
 
