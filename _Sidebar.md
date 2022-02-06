@@ -12,6 +12,7 @@ Theme Ontology
 - [Browse Themes](https://themeontology.org/themes)
 - [Browse Stories](https://themeontology.org/stories)
 - [Stories in Database Chart](https://themeontology.org/pub/tstpviz/all_stories_by_year.svg)
+- [R stoRy Package](https://cran.r-project.org/web/packages/stoRy/index.html)
 - [LTO JSON Files](https://themeontology.org/pub/data/)
 
 ### Publications
