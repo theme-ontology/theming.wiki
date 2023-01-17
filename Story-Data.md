@@ -10,5 +10,5 @@ If themes are different, on the other hand, the variations are considered differ
 This is usually the case in remakes of films.
 
 Every story must also be assigned a unique ID. While all text files are encoded in UTF-8, the story ID should be composed
-only of normal English characters and punctuation marks.
+only of normal English characters and punctuation marks. Note that commas are not allowed.
 A number of conventions are apparent from examining the story files.
