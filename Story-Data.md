@@ -4,7 +4,7 @@ literature, the *authors* is good information to specify as well. The descriptio
 may conceivably be used to distinguish between variations of a work.
 
 - Unless there is compelling reason to distinguish between translations (or other variations) of a story, the *title* should be as the work is best known in English. The original title may be specified as part of the description.
-- As a rule of thumb, the *date* should indicate the earliest time that the work is known to have been made available to a broad public. If there is a commonly accepted first publication date, that should be used.
+- As a rule of thumb, the *date* should indicate the earliest time that the work is known to have been made available to a broad public. If there is a widely accepted first publication date, that should be used.
 - Two variations on a story are normally considered the same story if all themes are the same. This is often the case in renditions of a Shakespeare play that largely adhere to the original script.
 If themes are different, on the other hand, the variations are considered different and should have different story entries.
 This is usually the case in remakes of films.
