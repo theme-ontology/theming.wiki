@@ -5,9 +5,9 @@ It falls on the themer to argue their case clearly.
 If, nonetheless, the discussion reaches an impasse there are a few different ways forward.
 
 Regarding story annotations, the best one is often to generalize the theme.
-For example, people may disagree regarding whether or not the idea [**the senseless of war**](https://themeontology.org/theme.php?name=the%20senselessness%20of%20war) is featured in a story yet would both agree that the topic of [**war**](https://themeontology.org/theme.php?name=war) itself was there.
-Or if not [**war**](https://themeontology.org/theme.php?name=war), then at least some sort of [**international issue**](https://themeontology.org/theme.php?name=international%20issue).
-Or if not that, at least some sort of theme about [**society**](https://themeontology.org/theme.php?name=society).
+For example, people may disagree regarding whether or not the idea [**the senseless of war**](https://www.themeontology.org/theme/the%20senselessness%20of%20war) is featured in a story yet would both agree that the topic of [**war**](https://www.themeontology.org/theme/war) itself was there.
+Or if not [**war**](https://www.themeontology.org/theme/war), then at least some sort of [**international issue**](https://www.themeontology.org/theme/international%20issue).
+Or if not that, at least some sort of theme about [**society**](https://www.themeontology.org/theme/society).
 
 Regarding theme definitions, the onus is first and foremost on the author to write a definition that is coherent, understandable, and that contains reasonably objective conditions for in what stories it applies.
 Even so, a promulgation of themes that are duplicates, minor variations, too specific, too broadly applicable etc. is not in the long term interest of the community.
