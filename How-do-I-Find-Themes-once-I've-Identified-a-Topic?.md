@@ -12,7 +12,7 @@ The process goes something like this:
 
 A merit of this approach is that it is quick and easy. However, it comes with the drawback that it makes minimal use of hierarchical relationships among themes, which can be exploited to guide the themer's thinking.
 
-**Top-down theming**: [This flowchart](https://themeontology.org/data/how-to-theme-flowchart-extended.pdf) illustrates a top-down protocol for identifying story themes.
+**Top-down theming**: [This flowchart](https://github.com/theme-ontology/tstp/blob/master/webui/data/how-to-theme-flowchart-extended.pdf) illustrates a top-down protocol for identifying story themes.
 It starts in the same was as with the bottom-up approach: Identify an important topic in a story.
 This time let's pick up on the passing issue of Little Red Riding-Hood being sent out on an errand to deliver a custard and a little pot of butter to her convalescing grandmother.
 It was Little Red Riding-Hood's mother who'd sent her on the errand out of concern for the grandmother who was described in the story as having recently been "very ill".
