@@ -2,11 +2,11 @@ In the previous section, we presented a thematic annotation of Andrew Lang's *Li
 Here we outline two complementary ways: a bottom-up approach, and a top-down approach. 
 Suppose we've identified that the idea all strangers can potentially be dangerous is an important topic in our Little Red Riding Hood example, and we wish to annotate Andrew Lang's version of the tale with an appropriate LTO theme.
 
-**Bottom-up theming**: Once a topic of interest has been identified, find an appropriate theme by typing relevant search terms into the Theme Ontology website [theme page](https://themeontology.org/themes) search box.
-In this example, the theme [**be wary of strangers**](https://themeontology.org/theme.php?name=be%20wary%20of%20strangers) is easily found by searching on the related term "strangers".
+**Bottom-up theming**: Once a topic of interest has been identified, find an appropriate theme by typing relevant search terms into the Theme Ontology website [theme page](https://www.themeontology.org/themes) search box.
+In this example, the theme [**be wary of strangers**](https://www.themeontology.org/theme/be%20wary%20of%20strangers) is easily found by searching on the related term "strangers".
 The process goes something like this:
 
-1. Navigate to the Theme Ontology website [theme page](https://themeontology.org/themes).
+1. Navigate to the Theme Ontology website [theme page](https://www.themeontology.org/themes).
 2. Type relevant keywords into the search box (e.g. "strangers").
 3. Examine the search results by eye to find a theme (e.g. "be wary of strangers") that fits the topic of interest (e.g. the idea all strangers can potentially be dangerous).
 
@@ -23,18 +23,18 @@ We start by asking who or what is at the center of the topic. In this case, let'
 She is worried about the well-being of the grandmother (i.e. her own mother).
 The next step is to which among the four theme domains to look for a theme that captures the topic at hand. We ask: Is the topic about...
 
-- some aspect of humanity (i.e. [**the human condition**](https://themeontology.org/theme.php?name=the%20human%20condition))? Answer: Yes, almost certainly.
-- problems that arise when large numbers of people live together in an ordered community (i.e. [**society**](https://themeontology.org/theme.php?name=society))? Answer: No, not really.
-- a view on the nature of reality (i.e. [**the pursuit of knowledge**](https://themeontology.org/theme.php?name=the%20pursuit%20of%20knowledge))? Answer: No, not at all.
-- a situation that goes beyond what a one can reasonably expect to experience in the course of their lifetime (i.e. [**speculative reality**](https://themeontology.org/theme.php?name=speculative%20fiction%20theme))? Answer: Absolutely not.
+- some aspect of humanity (i.e. [**the human condition**](https://www.themeontology.org/theme/the%20human%20condition))? Answer: Yes, almost certainly.
+- problems that arise when large numbers of people live together in an ordered community (i.e. [**society**](https://www.themeontology.org/theme/society))? Answer: No, not really.
+- a view on the nature of reality (i.e. [**the pursuit of knowledge**](https://www.themeontology.org/theme/the%20pursuit%20of%20knowledge))? Answer: No, not at all.
+- a situation that goes beyond what a one can reasonably expect to experience in the course of their lifetime (i.e. [**speculative fiction theme**](https://www.themeontology.org/theme/speculative%20fiction%20theme))? Answer: Absolutely not.
 
 Thus, we find ourselves squarely in [**the human condition**](https://themeontology.org/theme.php?name=the%20human%20condition) domain of the LTO.
 
 From there we follow the chart to the next level down and consider about whether the topic is about a single individual, a pair of individuals, or a group of individuals. There are different ways to slice the cake when it comes to capturing what's important to the topic of illness in the family.
-If we consider the mother and the grandmother as a pair of individuals, we quickly find the theme [**mother and daughter**](https://themeontology.org/theme.php?name=mother%20and%20daughter), which is indeed included in the above table.
+If we consider the mother and the grandmother as a pair of individuals, we quickly find the theme [**mother and daughter**](https://www.themeontology.org/theme/mother%20and%20daughter), which is indeed included in the above table.
 However, we may also specifically want to investigate the mother's situation solely from her own point of view.
 Looking under the category "a single individual", we notice "a challenge in life".
 Surely the mother's situation is one each and all of us will at some point encounter, so perhaps we can find something here that feels apt to describe the idea we are looking for.
-Perusing the category further, our eyes fall on [**coping with a loved one being gravely ill**](https://themeontology.org/theme.php?name=coping%20with%20a%20loved%20one%20being%20gravely%20ill). 
+Perusing the category further, our eyes fall on [**coping with a loved one being gravely ill**](https://www.themeontology.org/theme/coping%20with%20a%20loved%20one%20being%20gravely%20ill). 
 Bingo! 
 That is almost exactly the situation described.
