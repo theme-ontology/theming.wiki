@@ -7,16 +7,16 @@ literary thematic entity
 │   ├── human idea about life
 │   ├── human nature
 │   ├── personal human experience
-│   │    ├── human regular activity
-│   │    ├── humans in group
-│   │    ├── human in pairs
-│   │    ├── individual humans
-│   │    └── what life is like
+│   │   ├── human regular activity
+│   │   ├── humans in group
+│   │   ├── human in pairs
+│   │   ├── individual humans
+│   │   └── what life is like
 │   └── society
-│        ├── cross cultural issue
-│        ├── international issue
-│        ├── national social issue
-│        └── social ethical issue
+│       ├── cross cultural issue
+│       ├── international issue
+│       ├── national social issue
+│       └── social ethical issue
 ├── the natural world
 │   ├── folk belief
 │   ├── history
