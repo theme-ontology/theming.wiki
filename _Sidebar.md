@@ -9,11 +9,11 @@ Theme Ontology
 - [Discussions](https://github.com/theme-ontology/theming/discussions)
 
 ### Resources
-- [Browse Themes](https://themeontology.org/themes)
-- [Browse Stories](https://themeontology.org/stories)
+- [Browse Themes](https://www.themeontology.org/themes)
+- [Browse Stories](https://www.themeontology.org/stories)
 - [Stories in Database Chart](https://themeontology.org/pub/tstpviz/all_stories_by_year.svg)
-- [R stoRy Package](https://cran.r-project.org/web/packages/stoRy/index.html)
-- [LTO JSON Files](https://themeontology.org/pub/data/)
+- [R stoRy Package](https://github.com/theme-ontology/stoRy)
+- [LTO JSON Files](https://www.themeontology.org/data)
 
 ### Publications
 - [LTO Theory](http://ceur-ws.org/Vol-2518/paper-WODHSA8.pdf)
