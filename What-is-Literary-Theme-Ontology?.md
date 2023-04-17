@@ -3,41 +3,43 @@ Here is a bird's-eye view of the LTO upper-level organization:
 
 ```text
 literary thematic entity
-├── the human condition
-│   ├── individual human experience
-│   ├── humans in pairs
-│   ├── humans in group
+├── the human world
 │   ├── human idea about life
-│   ├── what life is like
-│   └── human regular activity
-├── society
-│   ├── cross cultural issue
-│   ├── national social issue
-│   ├── international social issue
-│   ├── social ethical issue
-│   └── problem of language and meaning
-├── the pursuit of knowledge
-│   ├── classical philosophy
+│   ├── human nature
+│   ├── personal human experience
+│   │    ├── human regular activity
+│   │    ├── humans in group
+│   │    ├── human in pairs
+│   │    ├── individual humans
+│   │    └── what life is like
+│   └── society
+│        ├── cross cultural issue
+│        ├── international issue
+│        ├── national social issue
+│        └── social ethical issue
+├── the natural world
+│   ├── folk belief
 │   ├── history
-│   ├── modern science
 │   ├── organized religion
+│   ├── philosophy
+│   ├── science
 │   ├── superseded scientific theory
-│   ├── superstition
 │   └── the art of war
-└── speculative fiction theme
+└── alternate reality
     ├── crackpot theory
     ├── speculative ability
     ├── speculative being
+    ├── speculative effect
     ├── speculative experience
-    ├── speculative habitat
+    ├── speculative natural process
+    ├── speculative place
     ├── speculative punishment
-    ├── speculative reality
     ├── speculative society
     ├── speculative technology
     └── speculative travel
 ```
 
-Descended from the root theme **literary thematic entity**, which is formally defined as "A topic that is explored in a work of fiction or an opinion that is conveyed about the said topic.", are the four upper-level theme domains: [**the human condition**](https://www.themeontology.org/theme/the%20human%20condition), [**society**](https://www.themeontology.org/theme/society), [**the pursuit of knowledge**](https://www.themeontology.org/theme/the%20pursuit%20of%20knowledge), and [**speculative fiction theme**](https://www.themeontology.org/theme/speculative%20fiction%20theme).
+Descended from the root theme **literary thematic entity**, which is formally defined as "A topic that is explored in a work of fiction or an opinion that is conveyed about the said topic.", are the three upper-level theme domains: [**the human world**](https://www.themeontology.org/theme/the%20human%20world), [**the natural world**](https://www.themeontology.org/theme/the%20natural%20world), and [**alternate reality**](https://www.themeontology.org/theme/alternate%20reality).
 
 Theme A is a parent of theme B if whenever B is topical in a story, then A is also topical in that story. Thus if theme B is found in a story, theme A is there implicitly. For example, [**nuclear weapons**](https://www.themeontology.org/theme/nuclear%20weapons) is a child of [**weapons of mass destruction**](https://www.themeontology.org/theme/weapons%20of%20mass%20destruction), which in turn is a child of [**war**](https://www.themeontology.org/theme/war). Whenever a warring faction gets nuked in a story, all three of these themes become topical.
 
