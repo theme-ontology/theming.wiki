@@ -37,6 +37,7 @@ Theming is also a good personal way to reflect on what really goes on in the sto
 * [Story Data](https://github.com/theme-ontology/theming/wiki/Story-Data)
 * [Collection Data](https://github.com/theme-ontology/theming/wiki/Collection-Data)
 * [Theme Data](https://github.com/theme-ontology/theming/wiki/Theme-Data)
+* [Versioning](https://github.com/theme-ontology/theming/wiki/Versioning)
 
 ## Contributing
 
