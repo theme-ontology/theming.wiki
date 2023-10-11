@@ -9,7 +9,7 @@ The Theme Ontology Project is an open access, community-based fiction studies un
 The name Literary Theme Ontology (LTO) is used to refer to the hierarchically structured collection of literary themes.
 The current developmental version of the LTO contains roughly 3,000 carefully defined themes.
 To date upwards of 4,000 stories (e.g., films, novels, TV series episodes, video game plots, etc.) have been annotated with LTO themes.
-Data from this repository can easily be incorporated into http://www.themeontology.org/. 
+Data from this repository can easily be incorporated into https://www.themeontology.org/. 
 There it can be examined in various ways.
 This tells us interesting things about the kind of stories we humans invent.
 Theming is also a good personal way to reflect on what really goes on in the stories we enjoy.
