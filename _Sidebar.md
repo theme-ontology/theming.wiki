@@ -11,7 +11,7 @@ Theme Ontology
 ### Resources
 - [Browse Themes](https://www.themeontology.org/themes)
 - [Browse Stories](https://www.themeontology.org/stories)
-- [Stories in Database Chart](https://themeontology.org/pub/tstpviz/all_stories_by_year.svg)
+- [totolo Python Package](https://pypi.org/project/totolo/)
 - [R stoRy Package](https://github.com/theme-ontology/stoRy)
 - [LTO JSON Files](https://www.themeontology.org/data)
 
