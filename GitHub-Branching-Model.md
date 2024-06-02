@@ -1,1 +1,0 @@
-[[images/github-model-v1-01.png]]
