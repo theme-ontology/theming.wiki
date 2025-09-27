@@ -1,1 +1,0 @@
-From LTO `v2023.06` on, [LTO releases](https://github.com/theme-ontology/theming/releases) are numbered according to the [CalVer](https://calver.org/) calendar versioning convention `YYYY.MM`. Earlier releases have [semantic version](https://semver.org/) numbers.

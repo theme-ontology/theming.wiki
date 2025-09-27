@@ -1,1 +1,0 @@
-You are encouraged to submit a [propose to revise an existing theme](https://github.com/theme-ontology/theming/issues/new?assignees=&labels=&template=propose-to-revise-an-existing-theme.md&title=) issue.
