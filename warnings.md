@@ -1,6 +1,7 @@
-**cmd**: import totolo; o=totolo.files('../notes'); o.print_warnings()
+**cmd**: 
 
 **output**:
+
 
 **&lt;end&gt;**
 
