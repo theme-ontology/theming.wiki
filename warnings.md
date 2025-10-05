@@ -5,7 +5,6 @@
 **output**:
 
 ```
-murderbot1x01: Undefined 'minor theme' with name 'married couple'
 ```
 
 *&lt;end&gt;*
