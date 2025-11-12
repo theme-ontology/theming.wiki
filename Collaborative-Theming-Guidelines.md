@@ -5,7 +5,7 @@ It falls on the themer to argue their case clearly.
 If, nonetheless, the discussion reaches an impasse there are a few different ways forward.
 
 Regarding story annotations, the best one is often to generalize the theme.
-For example, people may disagree regarding whether or not the idea [**the senseless of war**](https://www.themeontology.org/theme/the%20senselessness%20of%20war) is featured in a story yet would both agree that the topic of [**war**](https://www.themeontology.org/theme/war) itself was there.
+For example, people may disagree regarding whether or not the idea [**the horrors of war**](https://www.themeontology.org/theme/the%20horrors%20of%20war) is featured in a story yet would both agree that the topic of [**war**](https://www.themeontology.org/theme/war) itself was there.
 Or if not [**war**](https://www.themeontology.org/theme/war), then at least some sort of [**international issue**](https://www.themeontology.org/theme/international%20issue).
 Or if not that, at least some sort of theme about [**society**](https://www.themeontology.org/theme/society).
 
