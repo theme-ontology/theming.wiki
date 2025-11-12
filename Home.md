@@ -1,4 +1,4 @@
-# Welcome to the Theme Ontology Tutorial
+# Welcome to the Literary Theme Ontology Tutorial
 
 The Theme Ontology Project is an open access, community-based fiction studies undertaking to
 
