@@ -5,6 +5,16 @@
 **output**:
 
 ```
+rh2012e1x01: Undefined 'minor theme' with name 'domestic abuse'
+rh2012e1x06: Undefined 'minor theme' with name 'homophobia in society'
+rh2012e1x06: Undefined 'minor theme' with name 'partners on the force'
+rh2012e1x07: Undefined 'major theme' with name 'people being replaced by machines'
+rh2012e1x07: Undefined 'minor theme' with name 'coping with being separated from a loved one'
+rh2012e1x10: Undefined 'major theme' with name 'facing home invaders'
+rh2012e1x10: Undefined 'major theme' with name 'coping with the death of a loved one'
+rh2012e2x01: Undefined 'minor theme' with name 'shoplifting'
+rh2012e2x02: Undefined 'minor theme' with name 'coping with the death of a loved one'
+rh2012e2x02: Undefined 'minor theme' with name 'the desire to be someone else'
 ```
 
 *&lt;end&gt;*
