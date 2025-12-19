@@ -23,7 +23,7 @@ Theming is also a good personal way to reflect on what really goes on in the sto
 
 ## Story Thematic Annotation in Theory
 
-* [Thematically Annotating Andrew Lang's Little Red Riding-Hood](https://github.com/theme-ontology/theming/wiki/Theming-Andrew-Lang's-Little-Red-Riding-Hood)
+* [Thematically Annotating Andrew Lang's Little Red Riding-Hood](https://github.com/theme-ontology/theming/wiki/Thematically-Annotating-Andrew-Lang's-Little-Red-Riding-Hood)
 * [Thematically Annotating a TV Web Series](https://github.com/theme-ontology/theming/wiki/Thematically-Annotating-a-TV-Web-Series)
 * [How do I Find Themes once I've Identified a Topic?](https://github.com/theme-ontology/theming/wiki/How-do-I-Find-Themes-once-I've-Identified-a-Topic%3F)
 * [What if no Theme Fits my Identified Topic?](https://github.com/theme-ontology/theming/wiki/What-if-no-Theme-Fits-my-Identified-Topic%3F)
