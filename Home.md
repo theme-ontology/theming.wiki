@@ -21,7 +21,7 @@ Theming is also a good personal way to reflect on what really goes on in the sto
 * [What is the Literary Theme Ontology?](https://github.com/theme-ontology/theming/wiki/What-is-Literary-Theme-Ontology%3F)
 * [What Distinguishes a Central Theme from a Peripheral Theme?](https://github.com/theme-ontology/theming/wiki/What-Distinguishes-a-Central-Theme-from-a-Peripheral-Theme%3F)
 
-## Story Thematic Annotation in Theory
+## Thematic Annotation of Stories
 
 * [Thematically Annotating Andrew Lang's Little Red Riding-Hood](https://github.com/theme-ontology/theming/wiki/Thematically-Annotating-Andrew-Lang's-Little-Red-Riding-Hood)
 * [Thematically Annotating a TV or Web Series](https://github.com/theme-ontology/theming/wiki/Thematically-Annotating-a-TV-or-Web-Series)
