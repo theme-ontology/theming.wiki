@@ -14,7 +14,7 @@ Theme Ontology
 - [Python totolo Package](https://pypi.org/project/totolo/)
 - [R stoRy Package](https://github.com/theme-ontology/stoRy)
 - [LTO JSON Files](https://www.themeontology.org/data)
-- [Syntax check](https://github.com/theme-ontology/theming/wiki/warnings)
+- [Syntax Check](https://github.com/theme-ontology/theming/wiki/warnings)
 
 ### Publications
 - [LTO Theory](http://ceur-ws.org/Vol-2518/paper-WODHSA8.pdf)
