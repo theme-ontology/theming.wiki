@@ -1,1 +1,2 @@
-to be written
+The episodes of a TV or web series are typically organized in a [collection](https://github.com/theme-ontology/theming/wiki/Collection-Data). When theming a series, it is common for certain themes to persist across the entire run, from the first episode to the last. Best practice is to record such overarching themes at the collection level rather than repeating them in each individual episode. This avoids unnecessary duplication of the same theme and motivation across multiple stories. Any theme recorded at the collection level automatically applies to all episodes within that collection.
+
