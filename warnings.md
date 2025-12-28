@@ -5,7 +5,6 @@
 **output**:
 
 ```
-movie: Morels Invention (1974): Undefined 'major theme' with name 'what if I became a simulation'
 rh2012e1x01: Undefined 'minor theme' with name 'domestic abuse'
 rh2012e1x06: Undefined 'minor theme' with name 'homophobia in society'
 rh2012e1x06: Undefined 'minor theme' with name 'partners on the force'
@@ -15,7 +14,6 @@ rh2012e1x10: Undefined 'major theme' with name 'facing home invaders'
 rh2012e1x10: Undefined 'major theme' with name 'coping with the death of a loved one'
 rh2012e2x01: Undefined 'minor theme' with name 'shoplifting'
 rh2012e2x02: Undefined 'minor theme' with name 'coping with the death of a loved one'
-rh2012e2x02: Undefined 'minor theme' with name 'the desire to be someone else'
 voy2x19: Undefined 'major theme' with name 'what if I became a simulation'
 ```
 
