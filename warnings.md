@@ -5,6 +5,7 @@
 **output**:
 
 ```
+blackmirror7x04: Undefined 'major theme' with name 'psychedelic drug trip'
 rh2012e1x01: Undefined 'minor theme' with name 'domestic abuse'
 rh2012e1x06: Undefined 'minor theme' with name 'homophobia in society'
 rh2012e1x06: Undefined 'minor theme' with name 'partners on the force'
