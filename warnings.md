@@ -5,9 +5,9 @@
 **output**:
 
 ```
-movie: Rebecca (1940): Undefined 'minor theme' with name 'medical profession'
 movie: How Green Was My Valley (1940): Undefined 'minor theme' with name 'childish bulling'
 movie: Mrs. Miniver (1942): Undefined 'major theme' with name 'coping with the death of a loved one'
+movie: Rebecca (1940): Undefined 'minor theme' with name 'medical profession'
 blackmirror7x04: Undefined 'major theme' with name 'psychedelic drug trip'
 rh2012e1x01: Undefined 'minor theme' with name 'domestic abuse'
 rh2012e1x06: Undefined 'minor theme' with name 'homophobia in society'
