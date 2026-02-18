@@ -20,5 +20,6 @@ Theme Ontology
 - [LTO Theory](http://ceur-ws.org/Vol-2518/paper-WODHSA8.pdf)
 - [Enriched Themes in Star Trek](https://www.digitalstudies.org/articles/10.16995/dscn.316/)
 - [Story Recommender System](https://www.mdpi.com/1999-5903/11/9/182)
+- [LTO Classification Benchmark Dataset](https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.480)
 
 
