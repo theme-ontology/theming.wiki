@@ -16,6 +16,7 @@ movie: Mrs. Miniver (1942): Undefined 'major theme' with name 'coping with the d
 movie: Rebecca (1940): Undefined 'minor theme' with name 'medical profession'
 movie: The Great Ziegfeld (1936): Undefined 'major theme' with name 'entrepreneurship'
 blackmirror7x04: Undefined 'major theme' with name 'psychedelic drug trip'
+tc1983e01: Undefined 'minor theme' with name 'antisemitism'
 ftt1982e3x01: Undefined 'minor theme' with name 'entrepreneurship'
 ftt1982e4x07: Undefined 'minor theme' with name 'entrepreneurship'
 ftt1982e5x01: Undefined 'minor theme' with name 'entrepreneurship'
