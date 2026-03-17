@@ -5,12 +5,6 @@
 **output**:
 
 ```
-movie: How Green Was My Valley (1940): Undefined 'minor theme' with name 'childish bulling'
-movie: Mrs. Miniver (1942): Undefined 'major theme' with name 'coping with the death of a loved one'
-movie: Rebecca (1940): Undefined 'minor theme' with name 'medical profession'
-blackmirror7x04: Undefined 'major theme' with name 'psychedelic drug trip'
-blackmirror7x06: Undefined 'minor theme' with name 'the art of entrepreneurship'
-tc1983e01: Undefined 'minor theme' with name 'antisemitism'
 rh2012e1x01: Undefined 'minor theme' with name 'domestic abuse'
 rh2012e1x06: Undefined 'minor theme' with name 'homophobia in society'
 rh2012e1x06: Undefined 'minor theme' with name 'partners on the force'
@@ -20,7 +14,13 @@ rh2012e1x10: Undefined 'major theme' with name 'facing home invaders'
 rh2012e1x10: Undefined 'major theme' with name 'coping with the death of a loved one'
 rh2012e2x01: Undefined 'minor theme' with name 'shoplifting'
 rh2012e2x02: Undefined 'minor theme' with name 'coping with the death of a loved one'
+tc1983e01: Undefined 'minor theme' with name 'antisemitism'
 voy2x19: Undefined 'major theme' with name 'what if I became a simulation'
+blackmirror7x04: Undefined 'major theme' with name 'psychedelic drug trip'
+blackmirror7x06: Undefined 'minor theme' with name 'the art of entrepreneurship'
+movie: How Green Was My Valley (1940): Undefined 'minor theme' with name 'childish bulling'
+movie: Mrs. Miniver (1942): Undefined 'major theme' with name 'coping with the death of a loved one'
+movie: Rebecca (1940): Undefined 'minor theme' with name 'medical profession'
 ```
 
 *&lt;end&gt;*
