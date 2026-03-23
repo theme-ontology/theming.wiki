@@ -5,10 +5,10 @@
 **output**:
 
 ```
-movie: Marty (1955): Undefined 'minor theme' with name 'the art of entrepreneurship'
 movie: Around the World in 80 Days (1956): Undefined 'minor theme' with name 'military occupation'
-movie: Gigi (1958): Undefined 'major theme' with name 'what it is like to be rich'
 movie: Ben-Hur (1959): Undefined 'major theme' with name 'life in the Greco-Roman world'
+movie: Gigi (1958): Undefined 'major theme' with name 'what it is like to be rich'
+movie: Marty (1955): Undefined 'minor theme' with name 'the art of entrepreneurship'
 ```
 
 *&lt;end&gt;*
