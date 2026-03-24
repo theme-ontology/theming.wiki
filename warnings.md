@@ -5,10 +5,32 @@
 **output**:
 
 ```
+rh2012e2x01: Undefined 'major theme' with name 'facing an epidemic'
+rh2012e2x03: Undefined 'major theme' with name 'facing an epidemic'
+rh2012e2x05: Undefined 'minor theme' with name 'facing an epidemic'
+tos1x06: Undefined 'major theme' with name 'facing an epidemic'
+ent3x03: Undefined 'major theme' with name 'facing an epidemic'
+ent4x11: Undefined 'choice theme' with name 'facing an epidemic'
+bbf2x18: Undefined 'choice theme' with name 'facing an epidemic'
+tz1985e3x26: Undefined 'choice theme' with name 'facing an epidemic'
+voy3x12: Undefined 'choice theme' with name 'facing an epidemic'
+tz2002e1x34: Undefined 'major theme' with name 'facing an epidemic'
+tng1x03: Undefined 'major theme' with name 'facing an epidemic'
+tng1x11: Undefined 'minor theme' with name 'facing an epidemic'
+tng1x14: Undefined 'minor theme' with name 'facing an epidemic'
+ds91x05: Undefined 'choice theme' with name 'facing an epidemic'
+movie: Virus (1980): Undefined 'minor theme' with name 'facing an epidemic'
+movie: Mutiny in Outer Space (1965): Undefined 'major theme' with name 'facing an epidemic'
+movie: Mary Shelleys Frankenstein (1994): Undefined 'minor theme' with name 'facing an epidemic'
+movie: Mimic (1997): Undefined 'minor theme' with name 'facing an epidemic'
+movie: Things to Come (1936): Undefined 'minor theme' with name 'facing an epidemic'
+movie: Invasion from Inner Earth (1974): Undefined 'major theme' with name 'facing an epidemic'
+movie: The Omega Man (1971): Undefined 'major theme' with name 'facing an epidemic'
 movie: Around the World in 80 Days (1956): Undefined 'minor theme' with name 'military occupation'
 movie: Ben-Hur (1959): Undefined 'major theme' with name 'life in the Greco-Roman world'
 movie: Gigi (1958): Undefined 'major theme' with name 'what it is like to be rich'
 movie: Marty (1955): Undefined 'minor theme' with name 'the art of entrepreneurship'
+movie: Skylines (2020): Undefined 'minor theme' with name 'facing an epidemic'
 ```
 
 *&lt;end&gt;*
