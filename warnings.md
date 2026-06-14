@@ -5,6 +5,27 @@
 **output**:
 
 ```
+shortstory: The Celestial Omnibus (1911): Undefined 'choice theme' with name 'literature discussion'
+movie: The Stranger Within (1974): Undefined 'minor theme' with name 'literature discussion'
+movie: The Time Machine (2002): Undefined 'minor theme' with name 'literature discussion'
+movie: Deep Impact (1998): Undefined 'minor theme' with name 'literature discussion'
+rd1988e7x06: Undefined 'minor theme' with name 'literature discussion'
+tz1959e1x08: Undefined 'minor theme' with name 'literature discussion'
+tz1959e3x37: Undefined 'minor theme' with name 'literature discussion'
+tos3x21: Undefined 'minor theme' with name 'literature discussion'
+ent2x22: Undefined 'minor theme' with name 'literature discussion'
+ds92x22: Undefined 'minor theme' with name 'literature discussion'
+ds93x15: Undefined 'minor theme' with name 'literature discussion'
+ds93x20: Undefined 'minor theme' with name 'literature discussion'
+ds94x03: Undefined 'minor theme' with name 'literature discussion'
+voy1x10: Undefined 'minor theme' with name 'literature discussion'
+voy6x11: Undefined 'major theme' with name 'life in early modern Europe'
+voy6x17: Undefined 'major theme' with name 'life in early modern Europe'
+rbt1985e4x05: Undefined 'choice theme' with name 'literature discussion'
+as1985e2x08: Undefined 'minor theme' with name 'literature discussion'
+ahp3x05: Undefined 'minor theme' with name 'literature discussion'
+ahp5x14: Undefined 'minor theme' with name 'literature discussion'
+ahp5x21: Undefined 'minor theme' with name 'literature discussion'
 ```
 
 *&lt;end&gt;*
