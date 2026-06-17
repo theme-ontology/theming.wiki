@@ -59,6 +59,10 @@ as1985e2x08: Undefined 'minor theme' with name 'literature discussion'
 ahp3x05: Undefined 'minor theme' with name 'literature discussion'
 ahp5x14: Undefined 'minor theme' with name 'literature discussion'
 ahp5x21: Undefined 'minor theme' with name 'literature discussion'
+Collection: Marvel Cinematic Universe: Undefined 'component story' with name 'movie: SpiderMan: No Way Home (2021)'
+Collection: Spider-Man: Undefined 'component story' with name 'movie: SpiderMan: No Way Home (2021)'
+movie: Robot Stories (2003): Undefined 'component story' with name 'movie: Robot Stories (2003): The Robot Fixer'
+Collection: TRIPOD films: Undefined 'component story' with name 'movie: Unforgiven (1992)'
 ```
 
 *&lt;end&gt;*
