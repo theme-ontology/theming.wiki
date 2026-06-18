@@ -59,6 +59,9 @@ as1985e2x08: Undefined 'minor theme' with name 'literature discussion'
 ahp3x05: Undefined 'minor theme' with name 'literature discussion'
 ahp5x14: Undefined 'minor theme' with name 'literature discussion'
 ahp5x21: Undefined 'minor theme' with name 'literature discussion'
+Collection: Miscellaneous writings: Unrecognized 'story format' 'prose
+
+novel: A True Story (180)' (expected one of: film, game, prose, stage, tv)
 Collection: Marvel Cinematic Universe: Undefined 'component story' with name 'movie: SpiderMan: No Way Home (2021)'
 Collection: Spider-Man: Undefined 'component story' with name 'movie: SpiderMan: No Way Home (2021)'
 movie: Robot Stories (2003): Undefined 'component story' with name 'movie: Robot Stories (2003): The Robot Fixer'
