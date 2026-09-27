@@ -6,14 +6,13 @@ Theme Ontology
 ### Help
 - [[Home]]
 - [Issues](https://github.com/theme-ontology/theming/issues/new/choose)
-- [Discussions](https://github.com/theme-ontology/theming/discussions)
 
 ### Resources
-- [Browse Themes](https://www.themeontology.org/themes)
-- [Browse Stories](https://www.themeontology.org/stories)
+- [Browse Themes](https://themeontology.org/search/)
+- [Browse Stories](https://themeontology.org/search/)
 - [Python totolo Package](https://pypi.org/project/totolo/)
 - [R stoRy Package](https://github.com/theme-ontology/stoRy)
-- [LTO JSON Files](https://www.themeontology.org/data)
+- [LTO JSON Files](https://themeontology.org/versions/)
 - [Syntax Check](https://github.com/theme-ontology/theming/wiki/warnings)
 
 ### Publications
