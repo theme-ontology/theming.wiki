@@ -7,7 +7,7 @@ In the project notes files, peripheral themes are called *minor*.
 Central themes are called either *major* or *choice*.
 
 "Choice" themes are whatever the themer may care to consider truly important in the story.
-For example, is it is abundantly clear that the author with the whole of the story set out to make a point about [**war**](https://themeontology.org/theme/war.html), then it is reasonable to elevate this theme (or a suitable child theme) to the status of "choice".
+For example, if it is abundantly clear that the author with the whole of the story set out to make a point about [**war**](https://themeontology.org/theme/war.html), then it is reasonable to elevate this theme (or a suitable child theme) to the status of "choice".
 Distinguishing "choice" themes from "major" ones is a subjective enterprise and there are no strict rules.
 Anyone who is not interested in making this distinction may disregard the "choice" theme level and use the "major" theme level instead.
 The inclusion of "choice" as a level of importance is experimental and we will see where it takes us.

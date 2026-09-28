@@ -1,4 +1,4 @@
-In the previous section, we presented a thematic annotation of Andrew Lang's *Little Red Riding-Hood* without any mention of the process of finding themes in the first place.
+On the [Little Red Riding-Hood](https://github.com/theme-ontology/theming/wiki/Thematically-Annotating-Andrew-Lang's-Little-Red-Riding-Hood) page, we presented a thematic annotation of Andrew Lang's *Little Red Riding-Hood* without any mention of the process of finding themes in the first place.
 Here we outline two complementary ways: a bottom-up approach, and a top-down approach. 
 Suppose we've identified that the idea all strangers can potentially be dangerous is an important topic in our Little Red Riding Hood example, and we wish to annotate Andrew Lang's version of the tale with an appropriate LTO theme.
 
@@ -13,7 +13,7 @@ The process goes something like this:
 A merit of this approach is that it is quick and easy. However, it comes with the drawback that it makes minimal use of hierarchical relationships among themes, which can be exploited to guide the themer's thinking.
 
 **Top-down theming**: [This flowchart](https://github.com/theme-ontology/tstp/blob/master/webui/data/how-to-theme-flowchart-extended.pdf) illustrates a top-down protocol for identifying story themes. It predates the current three top-level domains, but the approach is the same.
-It starts in the same was as with the bottom-up approach: Identify an important topic in a story.
+It starts in the same way as with the bottom-up approach: Identify an important topic in a story.
 This time let's pick up on the passing issue of Little Red Riding-Hood being sent out on an errand to deliver a custard and a little pot of butter to her convalescing grandmother.
 It was Little Red Riding-Hood's mother who'd sent her on the errand out of concern for the grandmother who was described in the story as having recently been "very ill".
 So one topic of the story, exceedingly minor as it might be, pertains to concern over an ill family member.
@@ -31,7 +31,7 @@ Thus, we find ourselves squarely in [**the human world**](https://themeontology.
 Since the topic concerns the experiences of particular people rather than society at large, we continue to [**personal human experience**](https://themeontology.org/theme/personal-human-experience.html).
 
 From there we go one level down and consider whether the topic is about a single individual ([**individual humans**](https://themeontology.org/theme/individual-humans.html)), a pair of individuals ([**humans in pairs**](https://themeontology.org/theme/humans-in-pairs.html)), or a group of individuals ([**humans in group**](https://themeontology.org/theme/humans-in-group.html)). There are different ways to slice the cake when it comes to capturing what's important to the topic of illness in the family.
-If we consider the mother and the grandmother as a pair of individuals, we quickly find the theme [**mother and daughter**](https://themeontology.org/theme/mother-and-daughter.html), which is indeed included in the above table.
+If we consider the mother and the grandmother as a pair of individuals, we quickly find the theme [**mother and daughter**](https://themeontology.org/theme/mother-and-daughter.html), which is indeed included in the table on the Little Red Riding-Hood page.
 However, we may also specifically want to investigate the mother's situation solely from her own point of view.
 Looking under [**individual humans**](https://themeontology.org/theme/individual-humans.html), we notice [**human challenge in life**](https://themeontology.org/theme/human-challenge-in-life.html).
 Surely the mother's situation is one each and all of us will at some point encounter, so perhaps we can find something here that feels apt to describe the idea we are looking for.

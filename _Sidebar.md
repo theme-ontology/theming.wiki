@@ -8,8 +8,7 @@ Theme Ontology
 - [Issues](https://github.com/theme-ontology/theming/issues/new/choose)
 
 ### Resources
-- [Browse Themes](https://themeontology.org/search/)
-- [Browse Stories](https://themeontology.org/search/)
+- [Browse Themes and Stories](https://themeontology.org/search/)
 - [Python totolo Package](https://pypi.org/project/totolo/)
 - [R stoRy Package](https://github.com/theme-ontology/stoRy)
 - [LTO JSON Files](https://themeontology.org/versions/)

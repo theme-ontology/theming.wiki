@@ -32,8 +32,7 @@ Theming is also a good personal way to reflect on what really goes on in the sto
 
 ## Project Practicalities
 
-* [File Types](https://github.com/theme-ontology/theming/wiki/File-Types)
-* [Directory Structure](https://github.com/theme-ontology/theming/wiki/Directory-Structure)
+* [File Types and Directory Structure](https://github.com/theme-ontology/theming/wiki/Directory-Structure)
 * [GitHub Workflow](https://github.com/theme-ontology/theming/wiki/GitHub-Workflow)
 * [Story Data](https://github.com/theme-ontology/theming/wiki/Story-Data)
 * [Collection Data](https://github.com/theme-ontology/theming/wiki/Collection-Data)
@@ -44,13 +43,13 @@ Theming is also a good personal way to reflect on what really goes on in the sto
 
 There is no shortage of ways for you to contribute to the project.
 
-The thing you'll want to do is to fork the repository as described in this GitHub [help page](https://docs.github.com/en/github/getting-started-with-github/quickstart/fork-a-repo).
+If you are a project contributor with write access, create a branch as described in [GitHub Workflow](https://github.com/theme-ontology/theming/wiki/GitHub-Workflow). Otherwise, fork the repository as described in this GitHub [help page](https://docs.github.com/en/get-started/quickstart/fork-a-repo).
 
-The main way to contribute is by familiarizing yourself with the nuts and blots of how to thematically annotate stories, as described in this wiki, and then have fun theming what ever stories you please. It's always a good idea to thematically annotate stories in collaboration with others, if you can. Thematically annotated stories can be merged to the original project repository using [pull requests](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests).
+The main way to contribute is by familiarizing yourself with the nuts and bolts of how to thematically annotate stories, as described in this wiki, and then have fun theming whatever stories you please. It's always a good idea to thematically annotate stories in collaboration with others, if you can. Thematically annotated stories can be merged to the original project repository using [pull requests](https://docs.github.com/en/github/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests).
 
 Other ways you can contribute to the project include,
 * Improving on the stories that already exist in the database by 1) polishing up theme comments, 2) adding new themes, 3) raising issues to flag misapplied themes, and so on.
 * Improving on theme descriptions in particular, and theme entry contents in general.
 * Improve on existing story descriptions.
 
-For those interested contributing on higher level work, including LTO hierarchical organization, email [Paul Sheridan](https://github.com/paul-sheridan) with your GitHub user name to become a project contributor.
+For those interested in contributing on higher level work, including LTO hierarchical organization, contact [Paul Sheridan](https://github.com/paul-sheridan) on GitHub with your user name to become a project contributor.

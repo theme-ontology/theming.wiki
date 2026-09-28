@@ -1,4 +1,4 @@
-Any publicly known work of fiction that can be referenced and analyzed may be a considered as a *story* in this project.
+Any publicly known work of fiction that can be referenced and analyzed may be considered a *story* in this project.
 A story may take the form of a work of literature (e.g., a novel, a short story, a poem, a play), a film, a comic book, a television drama episode, a video game plot, and so on. To be admissible, a story entry must merely:
 - Unambiguously identify a story from the data entered, chiefly by date and title.
 - Indicate a story that's obtainable to anyone who wishes to review the themes of it.
