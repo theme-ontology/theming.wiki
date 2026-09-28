@@ -5,35 +5,6 @@
 **output**:
 
 ```
-novel: Journey to the Center of the Earth (1867): Undefined 'minor theme' with name 'cryptographic cypher'
-movie: The Apartment (1960): Undefined 'minor theme' with name 'donating one's body medical science'
-movie: West Side Story (1961): Undefined 'minor theme' with name 'the need to belong'
-movie: You Can't Take It with You (1938): Undefined 'minor theme' with name 'the corporate world'
-movie: The Wasp Woman (1959): Undefined 'major theme' with name 'the corporate world'
-movie: The Stuff (1985): Undefined 'major theme' with name 'the corporate world'
-movie: Iron Man 2 (2010): Undefined 'minor theme' with name 'the corporate world'
-movie: Transformers: Dark of the Moon (2011): Undefined 'minor theme' with name 'the corporate world'
-movie: Rollerball (1975): Undefined 'major theme' with name 'corporation interfering in politics'
-movie: SpiderMan: No Way Home (2021): Undefined 'minor theme' with name 'speculative suit'
-movie: Iron Man (2008): Undefined 'major theme' with name 'the corporate world'
-movie: Robots (2005): Undefined 'major theme' with name 'the corporate world'
-movie: Dr Jekyll and Ms Hyde (1995): Undefined 'major theme' with name 'the corporate world'
-movie: Jetsons: The Movie (1990): Undefined 'major theme' with name 'the corporate world'
-movie: Subliminal Seduction (1996): Undefined 'major theme' with name 'the corporate world'
-movie: Syngenor (1990): Undefined 'major theme' with name 'the corporate world'
-movie: The Wasp Woman (1995): Undefined 'major theme' with name 'the corporate world'
-Collection: Devs (2020): Undefined 'major theme' with name 'the corporate world'
-devs2020e1x05: Undefined 'minor theme' with name 'workplace relationship'
-tftc1989e7x09: Undefined 'major theme' with name 'the corporate world'
-columbo1971e7x03: Undefined 'major theme' with name 'the corporate world'
-pkded1x05: Undefined 'minor theme' with name 'the corporate world'
-tz2002e1x21: Undefined 'major theme' with name 'the corporate world'
-tz2002e1x22: Undefined 'minor theme' with name 'the corporate world'
-sherlock1x02: Undefined 'minor theme' with name 'cryptographic cypher'
-sherlock3x01: Undefined 'minor theme' with name 'cryptographic cypher'
-theexpanse1x09: Undefined 'major theme' with name 'corporation interfering in politics'
-voy4x18: Undefined 'minor theme' with name 'cryptographic cypher'
-owgm1x21: Undefined 'major theme' with name 'literature appreciation'
 ```
 
 *&lt;end&gt;*
