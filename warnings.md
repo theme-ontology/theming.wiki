@@ -5,6 +5,10 @@
 **output**:
 
 ```
+drwho1963e14x01: Undefined 'major theme' with name 'existential risk'
+drwho1963e14x01: Undefined 'minor theme' with name 'fate'
+drwho1963e14x01: Undefined 'minor theme' with name 'geocentrism'
+drwho1963e14x01: Undefined 'minor theme' with name 'flat earth'
 ```
 
 *&lt;end&gt;*
