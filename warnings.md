@@ -5,10 +5,16 @@
 **output**:
 
 ```
-drwho1963e14x01: Undefined 'major theme' with name 'existential risk'
-drwho1963e14x01: Undefined 'minor theme' with name 'fate'
-drwho1963e14x01: Undefined 'minor theme' with name 'geocentrism'
-drwho1963e14x01: Undefined 'minor theme' with name 'flat earth'
+play: The Wild Duck (1884): Undefined 'major theme' with name 'child neglect'
+movie: All Monsters Attack (1969): Undefined 'major theme' with name 'child neglect'
+movie: Clockstoppers (2002): Undefined 'major theme' with name 'child neglect'
+movie: Scorcher (2002): Undefined 'major theme' with name 'child neglect'
+movie: Autumn Sonata (1978): Undefined 'choice theme' with name 'child neglect'
+ahh2x07: Undefined 'major theme' with name 'child neglect'
+ahh2x15: Undefined 'major theme' with name 'child neglect'
+futurama7x16: Undefined 'major theme' with name 'child neglect'
+rbt1985e3x11: Undefined 'major theme' with name 'child neglect'
+as1985e2x11: Undefined 'choice theme' with name 'child neglect'
 ```
 
 *&lt;end&gt;*
