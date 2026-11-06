@@ -5,16 +5,23 @@
 **output**:
 
 ```
-play: The Wild Duck (1884): Undefined 'major theme' with name 'child neglect'
+movie: Autumn Sonata (1978): Undefined 'choice theme' with name 'child neglect'
 movie: All Monsters Attack (1969): Undefined 'major theme' with name 'child neglect'
 movie: Clockstoppers (2002): Undefined 'major theme' with name 'child neglect'
 movie: Scorcher (2002): Undefined 'major theme' with name 'child neglect'
-movie: Autumn Sonata (1978): Undefined 'choice theme' with name 'child neglect'
-ahh2x07: Undefined 'major theme' with name 'child neglect'
-ahh2x15: Undefined 'major theme' with name 'child neglect'
+movie: Ordinary People (1980): Undefined 'choice theme' with name 'child neglect'
+movie: Ordinary People (1980): Undefined 'choice theme' with name 'family falling apart'
+movie: Terms of Endearment (1983): Undefined 'choice theme' with name 'family falling apart'
+movie: Terms of Endearment (1983): Undefined 'major theme' with name 'family financial crisis'
+movie: Amadeus (1984): Undefined 'choice theme' with name 'coping with being eclipsed'
+movie: Amadeus (1984): Undefined 'minor theme' with name 'funeral'
+movie: Amadeus (1984): Undefined 'minor theme' with name 'coping wiht being ill and indisposed'
 futurama7x16: Undefined 'major theme' with name 'child neglect'
 rbt1985e3x11: Undefined 'major theme' with name 'child neglect'
+ahh2x07: Undefined 'major theme' with name 'child neglect'
+ahh2x15: Undefined 'major theme' with name 'child neglect'
 as1985e2x11: Undefined 'choice theme' with name 'child neglect'
+play: The Wild Duck (1884): Undefined 'major theme' with name 'child neglect'
 ```
 
 *&lt;end&gt;*
