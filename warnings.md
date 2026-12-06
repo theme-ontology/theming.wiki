@@ -5,15 +5,28 @@
 **output**:
 
 ```
-movie: Critters 3 (1991): Undefined 'minor theme' with name 'neglectful parent'
-movie: Close Encounters of the Third Kind (1977): Undefined 'minor theme' with name 'neglectful parent'
-tz2002e1x41: Undefined 'major theme' with name 'neglectful parent'
-owgm1x09: Undefined 'minor theme' with name 'neglectful parent'
-tz1985e2x05: Undefined 'minor theme' with name 'neglectful parent'
-talesfromtheloop1x01: Undefined 'major theme' with name 'neglectful parent'
-blackmirror5x03: Undefined 'minor theme' with name 'neglectful parent'
-tz1959e4x05: Undefined 'minor theme' with name 'neglectful parent'
-tz1959e5x36: Undefined 'major theme' with name 'neglectful parent'
+movie: Clockstoppers (2002): Undefined 'major theme' with name 'child neglect'
+movie: Scorcher (2002): Undefined 'major theme' with name 'child neglect'
+movie: The Stepford Wives (2004): Undefined 'minor theme' with name 'coping with being eclipsed by someone'
+movie: Autumn Sonata (1978): Undefined 'choice theme' with name 'child neglect'
+movie: All Monsters Attack (1969): Undefined 'major theme' with name 'child neglect'
+movie: The Illustrated Man (1969): Undefined 'major theme' with name 'upbringing by machines'
+movie: Terminator Genisys (2015): Undefined 'minor theme' with name 'upbringing by machines'
+tz2002e1x30: Undefined 'major theme' with name 'coping with being eclipsed by someone'
+talesoftheunexpected9x02: Undefined 'major theme' with name 'coping with being eclipsed by someone'
+rbt1985e3x11: Undefined 'major theme' with name 'child neglect'
+rbt1985e3x11: Undefined 'major theme' with name 'upbringing by machines'
+ahp5x24: Undefined 'minor theme' with name 'coping with being eclipsed by someone'
+futurama3x09: Undefined 'minor theme' with name 'upbringing by machines'
+futurama7x16: Undefined 'major theme' with name 'child neglect'
+ahh2x07: Undefined 'major theme' with name 'child neglect'
+ahh2x15: Undefined 'major theme' with name 'child neglect'
+tng2x14: Undefined 'major theme' with name 'coping with being eclipsed by someone'
+ldr2019e2x02: Undefined 'major theme' with name 'coping with being eclipsed by someone'
+tz1959e3x35: Undefined 'major theme' with name 'upbringing by machines'
+as1985e2x11: Undefined 'choice theme' with name 'child neglect'
+shortstory: The Machine Stops (1909): Undefined 'minor theme' with name 'upbringing by machines'
+play: The Wild Duck (1884): Undefined 'major theme' with name 'child neglect'
 ```
 
 *&lt;end&gt;*
