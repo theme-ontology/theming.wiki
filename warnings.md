@@ -5,23 +5,23 @@
 **output**:
 
 ```
-movie: X-Men: Days of Future Past (2014): Undefined 'major theme' with name 'fighting evil with evil'
+movie: The Stepford Wives (2004): Undefined 'minor theme' with name 'coping with being eclipsed by a family member'
 movie: Critters 3 (1991): Undefined 'minor theme' with name 'neglectful parent'
 movie: The Fifth Element (1997): Undefined 'minor theme' with name 'fighting evil with evil'
+movie: X-Men: Days of Future Past (2014): Undefined 'major theme' with name 'fighting evil with evil'
 movie: Close Encounters of the Third Kind (1977): Undefined 'minor theme' with name 'neglectful parent'
-movie: The Stepford Wives (2004): Undefined 'minor theme' with name 'coping with being eclipsed by a family member'
 tz2002e1x30: Undefined 'major theme' with name 'coping with being eclipsed by a family member'
 tz2002e1x41: Undefined 'major theme' with name 'neglectful parent'
+talesoftheunexpected9x02: Undefined 'major theme' with name 'coping with being eclipsed by a family member'
+ahp5x24: Undefined 'minor theme' with name 'coping with being eclipsed by a family member'
+owgm1x09: Undefined 'minor theme' with name 'neglectful parent'
+tz1985e2x05: Undefined 'minor theme' with name 'neglectful parent'
+tng2x14: Undefined 'major theme' with name 'coping with being eclipsed by a family member'
+talesfromtheloop1x01: Undefined 'major theme' with name 'neglectful parent'
 blackmirror5x03: Undefined 'minor theme' with name 'neglectful parent'
 ldr2019e2x02: Undefined 'major theme' with name 'coping with being eclipsed by a family member'
-owgm1x09: Undefined 'minor theme' with name 'neglectful parent'
-talesfromtheloop1x01: Undefined 'major theme' with name 'neglectful parent'
 tz1959e4x05: Undefined 'minor theme' with name 'neglectful parent'
 tz1959e5x36: Undefined 'major theme' with name 'neglectful parent'
-tng2x14: Undefined 'major theme' with name 'coping with being eclipsed by a family member'
-tz1985e2x05: Undefined 'minor theme' with name 'neglectful parent'
-ahp5x24: Undefined 'minor theme' with name 'coping with being eclipsed by a family member'
-talesoftheunexpected9x02: Undefined 'major theme' with name 'coping with being eclipsed by a family member'
 ```
 
 *&lt;end&gt;*
