@@ -8,12 +8,12 @@
 movie: Critters 3 (1991): Undefined 'minor theme' with name 'neglectful parent'
 movie: Close Encounters of the Third Kind (1977): Undefined 'minor theme' with name 'neglectful parent'
 tz2002e1x41: Undefined 'major theme' with name 'neglectful parent'
-owgm1x09: Undefined 'minor theme' with name 'neglectful parent'
-tz1985e2x05: Undefined 'minor theme' with name 'neglectful parent'
-talesfromtheloop1x01: Undefined 'major theme' with name 'neglectful parent'
 blackmirror5x03: Undefined 'minor theme' with name 'neglectful parent'
+owgm1x09: Undefined 'minor theme' with name 'neglectful parent'
+talesfromtheloop1x01: Undefined 'major theme' with name 'neglectful parent'
 tz1959e4x05: Undefined 'minor theme' with name 'neglectful parent'
 tz1959e5x36: Undefined 'major theme' with name 'neglectful parent'
+tz1985e2x05: Undefined 'minor theme' with name 'neglectful parent'
 ```
 
 *&lt;end&gt;*
