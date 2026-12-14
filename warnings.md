@@ -5,18 +5,28 @@
 **output**:
 
 ```
+movie: Autumn Sonata (1978): Undefined 'major theme' with name 'caring for someone with special needs'
+movie: Nashville (1975): Undefined 'minor theme' with name 'caring for someone with special need'
+movie: There Will Be Blood (2007): Undefined 'minor theme' with name 'caring for someone with special needs'
+movie: Abraxas Guardian of the Universe (1990): Undefined 'major theme' with name 'caring for someone with special needs'
 movie: Critters 3 (1991): Undefined 'minor theme' with name 'neglectful parent'
 movie: Close Encounters of the Third Kind (1977): Undefined 'minor theme' with name 'neglectful parent'
 tz2002e1x41: Undefined 'major theme' with name 'neglectful parent'
-blackmirror5x03: Undefined 'minor theme' with name 'neglectful parent'
 drwho1974e14x01-04: Undefined 'minor theme' with name 'geocentrism'
 drwho1974e14x09-12: Undefined 'minor theme' with name 'tough decision'
 drwho1974e14x21-27: Undefined 'minor theme' with name 'speculative event'
 owgm1x09: Undefined 'minor theme' with name 'neglectful parent'
+ds95x16: Undefined 'major theme' with name 'caring for someone with special needs'
+tz1985e2x05: Undefined 'major theme' with name 'caring for someone with special needs'
+tz1985e2x05: Undefined 'minor theme' with name 'neglectful parent'
+pkded1x03: Undefined 'major theme' with name 'caring for someone with special needs'
 talesfromtheloop1x01: Undefined 'major theme' with name 'neglectful parent'
+ic1976e02: Undefined 'minor theme' with name 'caring for someone with special needs'
+blackmirror5x03: Undefined 'minor theme' with name 'neglectful parent'
+tz1959e4x05: Undefined 'major theme' with name 'caring for someone with special needs'
 tz1959e4x05: Undefined 'minor theme' with name 'neglectful parent'
 tz1959e5x36: Undefined 'major theme' with name 'neglectful parent'
-tz1985e2x05: Undefined 'minor theme' with name 'neglectful parent'
+play: The Wild Duck (1884): Undefined 'major theme' with name 'caring for someone with special needs'
 ```
 
 *&lt;end&gt;*
