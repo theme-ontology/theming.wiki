@@ -5,19 +5,19 @@
 **output**:
 
 ```
-movie: Nashville (1975): Undefined 'minor theme' with name 'caring for someone with special need'
-movie: Critters 3 (1991): Undefined 'minor theme' with name 'neglectful parent'
-movie: Close Encounters of the Third Kind (1977): Undefined 'minor theme' with name 'neglectful parent'
+blackmirror5x03: Undefined 'minor theme' with name 'neglectful parent'
+tz1985e2x05: Undefined 'minor theme' with name 'neglectful parent'
+tz1959e4x05: Undefined 'minor theme' with name 'neglectful parent'
+tz1959e5x36: Undefined 'major theme' with name 'neglectful parent'
+talesfromtheloop1x01: Undefined 'major theme' with name 'neglectful parent'
 tz2002e1x41: Undefined 'major theme' with name 'neglectful parent'
+owgm1x09: Undefined 'minor theme' with name 'neglectful parent'
 drwho1974e14x01-04: Undefined 'minor theme' with name 'geocentrism'
 drwho1974e14x09-12: Undefined 'minor theme' with name 'tough decision'
 drwho1974e14x21-27: Undefined 'minor theme' with name 'speculative event'
-owgm1x09: Undefined 'minor theme' with name 'neglectful parent'
-tz1985e2x05: Undefined 'minor theme' with name 'neglectful parent'
-talesfromtheloop1x01: Undefined 'major theme' with name 'neglectful parent'
-blackmirror5x03: Undefined 'minor theme' with name 'neglectful parent'
-tz1959e4x05: Undefined 'minor theme' with name 'neglectful parent'
-tz1959e5x36: Undefined 'major theme' with name 'neglectful parent'
+movie: Close Encounters of the Third Kind (1977): Undefined 'minor theme' with name 'neglectful parent'
+movie: Nashville (1975): Undefined 'minor theme' with name 'caring for someone with special need'
+movie: Critters 3 (1991): Undefined 'minor theme' with name 'neglectful parent'
 ```
 
 *&lt;end&gt;*
